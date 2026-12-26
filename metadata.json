@@ -1,0 +1,6 @@
+{
+  "name": "ZAMO",
+  "description": "منصة ZAMO للألعاب الجماعية الخاصة مع الأصدقاء — Your Friends. Your Game. اللعب أحلى مع جماعتك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
